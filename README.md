@@ -67,9 +67,17 @@ Weather-App/
 
 ## 📸 Screenshots
 
-Coming soon.
+### Tokyo Page
 
----
+![Tokyo](screenshots/tokyo.png)
+
+### London Weather
+
+![London](screenshots/london.png)
+
+### Jeddah Weather
+
+![Jeddah](screenshots/jeddah.png)
 
 ## 👩‍💻 Author
 
