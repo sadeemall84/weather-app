@@ -37,7 +37,7 @@ cityInput.addEventListener("keypress", function (event) {
 
 async function getWeather(city) {
 
-    const apiKey = "549f9f00ff51faf9a70363f302e506fb";
+    const apiKey = "YOUR_IP_KEY";
 
     const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
 
